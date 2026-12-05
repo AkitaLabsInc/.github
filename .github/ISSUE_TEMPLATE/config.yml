@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Licensing, briefings, and NDAs
+    url: https://akitalabs.ca/#contact
+    about: OEM licensing and technical briefings go through Akita Labs.
+  - name: Government, industry, and investors
+    url: mailto:info@akitalabs.ca
+    about: Government programs, defense and aerospace companies, UAS manufacturers, strategic investors, and corporate development.
+  - name: Report a vulnerability
+    url: https://github.com/AkitaLabsInc/.github/blob/main/SECURITY.md
+    about: Email info@akitalabs.ca. Do not file a public issue for an unfixed vulnerability.
