@@ -4,6 +4,12 @@ Akita Labs Inc. is a deep-tech intellectual property and software licensing firm
 
 The company is headquartered in Niagara Falls, Ontario, Canada. [Akita Engineering](https://github.com/AkitaEngineering) is the advanced R&D division of Akita Labs Inc.
 
+## OspreyVR
+
+OspreyVR lets you see and control your KDE Plasma desktop from the Meta Quest browser over your local network.
+
+[Download for Linux x86-64](https://akitalabsinc.github.io/ospreyvr-downloads/#download) · [Commercial licensing](https://akitalabsinc.github.io/ospreyvr-downloads/#commercial)
+
 ## Portfolio
 
 | Domain | What partners license |
